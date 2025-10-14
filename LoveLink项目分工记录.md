@@ -78,5 +78,7 @@
 
 
 ## 进度计划
+<img width="4340" height="1840" alt="4af955c4b0274ccb9c47fa8395be577" src="https://github.com/user-attachments/assets/737a458b-9d8f-4cab-afbb-56472a274a15" />
+
 
 URL：[UPGantt | 云端甘特图工具](https://gantt.mindsup.cn/project)
